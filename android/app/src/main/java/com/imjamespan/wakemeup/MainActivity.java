@@ -301,7 +301,7 @@ public final class MainActivity extends Activity {
         if (destination == null && !device.lan()) {
             for (InetAddress address : InetAddress.getAllByName(device.host())) {
                 if (address instanceof Inet4Address) {
-                    destination = address.getAddressBytes();
+                    destination = address.getAddress();
                     break;
                 }
             }
